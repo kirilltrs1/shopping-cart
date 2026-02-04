@@ -1,0 +1,43 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 15px 20px;
+  background: #03101a;
+  color: white;
+}
+.nav a { 
+    color: white; 
+    margin: 0 8px; 
+    text-decoration: none }
+.nav .brand { 
+    font-weight: 700; 
+    font-size: 1.1rem }
+.nav .badge {
+  background: #ff5252;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-left: 6px;
+  font-weight: 700;
+}
+.nav .cart-link {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+}
+.nav .cart-icon {
+  width: 22px;
+  height: 22px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.nav .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
